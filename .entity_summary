@@ -1,0 +1,1 @@
+- Allgemeine Eingabe (allgemeine_eingabe): titel[string/text], beschreibung[string/textarea], datum[date/date], kategorie[lookup/select], anmerkungen[string/textarea]
